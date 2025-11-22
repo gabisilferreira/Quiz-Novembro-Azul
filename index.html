@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Novembro Azul</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="jogo">
+        <div class="titulo">
+            <h1>Quiz Novembro Azul</h1>
+            <img src="https://i.pinimg.com/736x/9a/d6/34/9ad63470573ca8308314001c9dce66d9.jpg" alt="logo novembro azul">
+        </div>
+
+        <h2 class="subtitulo">Responda às perguntas abaixo e descubra quanto você sabe sobre a saúde do homem.</h2>
+
+        <section class="quiz">
+
+            <div class="pergunta">
+                <h3>A campanha voltada para saúde do homem ocorre no mês de:</h3>
+                <div class="btn">
+                    <button class="errado">Setembro</button>
+                    <button class="errado">Outubro</button>
+                    <button class="certo">Novembro</button>
+                    <button class="errado">Dezembro</button>
+                </div>
+                <button class="enviar">Responder</button>
+            </div>
+
+            <div class="pergunta esconder">
+                <h3>O Novembro Azul foca exclusivamente no câncer de próstata, ignorando outras doenças e a saúde geral do homem.</h3>
+                <div class="btn">
+                    <button class="certo">Falso</button>
+                    <button class="errado">Verdadeiro</button>
+                </div>
+                <button class="enviar">Responder</button>
+            </div>
+
+            <div class="pergunta esconder">
+                <h3>Qual exame de sangue é frequentemente solicitado, em conjunto com o toque retal, para rastreamento do câncer de próstata?</h3>
+                <div class="btn">
+                    <button class="errado">HPV</button>
+                    <button class="certo">Teste de PSA</button>
+                    <button class="errado">Hemograma</button>
+                    <button class="errado">Glicemia</button>
+                </div>
+                <button class="enviar">Responder</button>
+            </div>
+
+            <div class="pergunta esconder">
+                <h3>Qual é a idade média recomendada para homens sem fatores de risco iniciarem o rastreamento do câncer de próstata?</h3>
+                <div class="btn">
+                    <button class="errado">A partir de 40 anos</button>
+                    <button class="errado">A partir de 62 anos</button>
+                    <button class="errado">A partir de 70 anos</button>
+                    <button class="certo">A partir de 50 anos</button>
+                </div>
+                <button class="enviar">Responder</button>
+            </div>
+
+            <div class="pergunta esconder">
+                <h3>Além da saúde da próstata, o que mais o movimento Novembro Azul NÃO incentiva para o bem-estar do homem?</h3>
+                <div class="btn">
+                    <button class="errado">Cuidar da saúde mental</button>
+                    <button class="errado">Praticar exercícios físicos</button>
+                    <button class="certo">Ir ao médico em último caso</button>
+                    <button class="errado">Dormir bem</button>
+                </div>
+                <button class="enviar">Responder</button>
+            </div>
+
+        </section>
+
+        <div class="final esconder">
+            <h1>Obrigada por jogar!</h1>
+            <br><br>
+            <h2>Você acertou o total de:</h2>
+            <p id="resposta"></p>
+            <br>
+            <h3>Cuide-se. A prevenção é o melhor caminho.</h3>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
